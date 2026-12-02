@@ -19,7 +19,7 @@ My DSA practice journey using C++.
 | [9. Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | [C++](Arrays/Palindrome_num.cpp) |
 | [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | [C++](Arrays/Remove-duplicates.cpp) |
 | [35. Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | [C++](Arrays/Search_insert_position.cpp) |
-| [189. Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | [C++](Arrays/Rotate-array-to-right-by-k.cpp) <br> [G4G,Similar](Arrays/Rotate-right-by-one)|
+| [189. Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | [C++](Arrays/Rotate-array-to-right-by-k.cpp) <br> [Similar problem (G4G)](Arrays/Rotate-right-by-one)|
 | [268. Missing Number](https://leetcode.com/problems/missing-number/) | Easy | [C++](Arrays/Missing_num.cpp) |
 | [1295. Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/) | Easy | [C++](Arrays/Even_num_of_digits.cpp) |
 | [1346. Check If N and Its Double Exist](https://leetcode.com/problems/check-if-n-and-its-double-exist/) | Easy | [C++](Arrays/Check_n_double.cpp) |
