@@ -15,7 +15,7 @@ My DSA practice journey using C++.
 | Problem | Difficulty | Solution |
 |---|---|---|
 | [1. Two Sum](https://leetcode.com/problems/two-sum/) | Easy | [C++](Arrays/Two_Sum.cpp) |
-| [7. Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Med | [C++](Arrays/Reverse_integer.cpp) |
+| [7. Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | [C++](Arrays/Reverse_integer.cpp) |
 | [9. Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | [C++](Arrays/Palindrome_num.cpp) |
 | [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | [C++](Arrays/Remove-duplicates.cpp) |
 | [35. Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | [C++](Arrays/Search_insert_position.cpp) |
