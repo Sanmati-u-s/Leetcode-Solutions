@@ -60,7 +60,7 @@ My DSA practice journey using C++.
 
 ### Bit
 
-| # | Problem | Difficulty | Solution |
-|---|---|---|---|
-| 1 | [191. Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | Easy | [C++](Bit/Number_1_bit.cpp) |
+| Problem | Difficulty | Solution |
+|---|---|---|
+| [191. Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | Easy | [C++](Bit/Number_1_bit.cpp) |
 
