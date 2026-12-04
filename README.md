@@ -30,6 +30,8 @@ My DSA practice journey using C++.
 | [2535. Difference Between Element Sum and Digit Sum of an Array](https://leetcode.com/problems/difference-between-element-sum-and-digit-sum-of-an-array/) | Easy | [C++](Arrays/Ele-dig-sum.cpp) |
 | [2706. Buy Two Chocolates](https://leetcode.com/problems/bu-two-chocolates/) | Easy | [C++](Arrays/Buy-two-choco.cpp) |
 | [3550. Smallest Index With Digit Sum Equal to Index](https://leetcode.com/problems/smallest-index-with-digit-sum-equal-to-index/) | Easy | [C++](Arrays/Digit-sum-index.cpp) |
+| [3884. First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | [C++](Arrays/First-matching-char.cpp) |
+
 
 
 
